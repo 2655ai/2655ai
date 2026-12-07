@@ -8,8 +8,8 @@
 
 | 项目 | 功能简介 | 运行环境 | 直接下载 |
 | :--- | :--- | :--- | :--- |
-| **[遥控器中心 Remote Bridge Hub](https://github.com/xxb26553663-star/remote-bridge-hub)** | 小米蓝牙遥控器 2 Pro（RC003）、T1 谷歌语音遥控器、汉王 V60 语音笔的三套独立按键映射与语音麦克风桥接程序 | Windows 10 / 11 64位 | **[前往下载安装包 →](https://github.com/xxb26553663-star/remote-bridge-hub/releases)** |
-| **[中文拖图超清化 Real-ESRGAN](https://github.com/xxb26553663-star/realesrgan-dragdrop-zh)** | 把图片拖到图标上即可在原图旁生成高清放大图；本机显卡离线处理、支持中文路径、保留原图不覆盖 | Windows 10 / 11 64位（支持 Vulkan） | **[前往下载便携版 →](https://github.com/xxb26553663-star/realesrgan-dragdrop-zh/releases)** |
+| **[遥控器中心 Remote Bridge Hub](https://github.com/2655ai/remote-bridge-hub)** | 小米蓝牙遥控器 2 Pro（RC003）、T1 谷歌语音遥控器、汉王 V60 语音笔的三套独立按键映射与语音麦克风桥接程序 | Windows 10 / 11 64位 | **[前往下载安装包 →](https://github.com/2655ai/remote-bridge-hub/releases)** |
+| **[中文拖图超清化 Real-ESRGAN](https://github.com/2655ai/realesrgan-dragdrop-zh)** | 把图片拖到图标上即可在原图旁生成高清放大图；本机显卡离线处理、支持中文路径、保留原图不覆盖 | Windows 10 / 11 64位（支持 Vulkan） | **[前往下载便携版 →](https://github.com/2655ai/realesrgan-dragdrop-zh/releases)** |
 
 ---
 
